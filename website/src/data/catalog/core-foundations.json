@@ -102,6 +102,27 @@
     "featured": false
   },
   {
+    "id": "pauls-python-course",
+    "title": "Paul's Python Course",
+    "url": "https://paulspythoncourse.com",
+    "summary": "A free, browser-based Python course where you learn by building 116 projects, from print() to machine learning.",
+    "description": "Each project runs in the browser with step-by-step instructions and tests that check your code, so there is nothing to install. It starts at print() and works up through files, algorithms and data to machine learning. The first act needs no account, and the rest needs a free one.",
+    "category": "core-foundations",
+    "subcategory": "Basic Resources",
+    "provider": "Paul's Python Course",
+    "recommendedOrder": 4,
+    "tags": [
+      "course",
+      "interactive",
+      "beginner",
+      "projects"
+    ],
+    "difficulty": "beginner",
+    "format": "course",
+    "access": "free",
+    "featured": false
+  },
+  {
     "id": "python-getting-started",
     "title": "Python Getting Started",
     "url": "https://www.python.org/about/gettingstarted",
