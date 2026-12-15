@@ -51,7 +51,7 @@ describe("directory filtering", () => {
       access: ["free", "open-source"],
     });
 
-    expect(filtered).toHaveLength(144);
+    expect(filtered).toHaveLength(145);
     expect(filtered.every((resource) => resource.access !== "paid")).toBe(true);
   });
 
@@ -152,9 +152,9 @@ describe("facet counts", () => {
       defaultDirectoryFilters,
     );
 
-    expect(counts.all).toBe(148);
+    expect(counts.all).toBe(149);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      148 + 148,
+      149 + 149,
     );
     expect(counts["data-ai"]).toBe(64);
   });
@@ -165,7 +165,7 @@ describe("facet counts", () => {
       category: "web-dev",
     });
 
-    expect(counts.all).toBe(148);
+    expect(counts.all).toBe(149);
     expect(counts["web-dev"]).toBe(1);
   });
 
@@ -174,9 +174,9 @@ describe("facet counts", () => {
     const access = getAccessFacetCounts(resources, defaultDirectoryFilters);
 
     expect(Object.values(levels).reduce((sum, count) => sum + count, 0)).toBe(
-      148,
+      149,
     );
-    expect(access.free + access["open-source"]).toBe(144);
+    expect(access.free + access["open-source"]).toBe(145);
   });
 });
 

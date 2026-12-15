@@ -10,7 +10,7 @@ import {
 import { normalizeUrl, resourceSchema } from "@/lib/schema";
 
 const expectedCounts = {
-  "core-foundations": 7,
+  "core-foundations": 8,
   "books-guides": 6,
   "web-dev": 1,
   "data-ai": 64,
@@ -22,7 +22,7 @@ const expectedCounts = {
 describe("resource catalog", () => {
   it("ships the complete README catalog", () => {
     expect(resources.length).toBeGreaterThanOrEqual(100);
-    expect(resources.length).toBe(148);
+    expect(resources.length).toBe(149);
   });
 
   it("validates every resource against the schema", () => {

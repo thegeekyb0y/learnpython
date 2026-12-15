@@ -358,15 +358,16 @@ Every resource in this repository, grouped by category and subcategory. This sec
 
 <!-- CATALOG:START -->
 
-### Core & Foundations (7)
+### Core & Foundations (8)
 
-#### Basic Resources (3)
+#### Basic Resources (4)
 
 | Resource | Provider | Format | Details |
 | --- | --- | --- | --- |
 | [Awesome Python](https://github.com/vinta/awesome-python) | Vinta Chen | Docs | [Open drawer](https://thegeekyb0y.github.io/learnpython/?r=awesome-python) |
 | [futurecoder](https://futurecoder.io) | futurecoder | Course | [Open drawer](https://thegeekyb0y.github.io/learnpython/?r=futurecoder) |
 | [Learn Python Roadmap](https://github.com/thegeekyb0y/learnpython/blob/main/roadmap.md) | Aditya Tiwari | Docs | [Open drawer](https://thegeekyb0y.github.io/learnpython/?r=learn-python-roadmap) |
+| [Paul's Python Course](https://paulspythoncourse.com) | Paul's Python Course | Course | [Open drawer](https://thegeekyb0y.github.io/learnpython/?r=pauls-python-course) |
 
 #### General (3)
 
